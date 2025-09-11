@@ -1,0 +1,10 @@
+langchain            # Framework to build LLM pipelines
+langchain-core       # Core interfaces/utilities (lighter package)
+langchain-community  # Connectors/loaders/tools separated from core
+pypdf                # PDF text extraction
+pymupdf              # Faster PDF parser with images support
+sentence-transformers # Pretrained models for text embeddings
+faiss-cpu            # Vector database for similarity search
+chromadb             # Lightweight vector database
+langchain-google-genai # LangChain connector for Google Gemini
+python-dotenv        # For managing environment variables
